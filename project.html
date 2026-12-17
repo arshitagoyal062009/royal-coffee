@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project</title>
+</head>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        color:#D4A64A;
+    }
+    #sec1{
+        display: flex;
+        justify-content:space-between;
+        align-items:center;
+        background-color:#180207;
+        position: fixed;
+        width: 100%;
+    }
+     #sec2 #taste h1{
+        padding-top: 150px;
+    }
+    #sec1 img{
+        border-radius:50%;
+        height:100px;
+        padding-left:10px;
+    }
+    #sec1 a{
+        text-decoration:none;
+        padding:10px;
+        top:30px;
+        padding-right:10px;
+    }
+    #sec2{
+        width:100%;
+        background-color:#2B050B;
+        height:100%;
+    }
+    #sec2 h1{
+        padding-top: 30px;
+        padding-left: 100px;
+    }
+    #sec2 p{
+        padding-top:0px;
+        margin-top: 5px;
+        font-size:30px;
+        padding-bottom:20px;
+        padding-left:100px;
+        color: #C9A0A0;
+    }
+    #sec2 div{
+        display:flex;
+        justify-content: space-between;
+        align-items: center;
+        width:80%;
+    }
+    #sec2 div img{
+       width:650px;
+       height:500px;
+       object-fit: cover;
+       padding-bottom: 50px;
+       padding-left: 300px;
+    }
+    #sec3{
+        background-color: #2B050B;
+        letter-spacing: normal;
+        height: 100vh;
+    }
+    #sec3 p{
+        font-size: 30px;
+        color:#C9A0A0;
+        padding-left:10px;
+    }
+    #sec3 h1{
+        text-align: center;
+        color:#D4A64A;
+        font-size:50px;
+  }
+    #sec3 h2{
+        padding-left: 10px;
+        text-decoration:solid;
+        font-size: 35px;
+    }
+    #sec4{
+        background-color: #2B050B;
+        padding-top: 50px;
+        height: 100vh;
+    }
+    #sec4 h1{
+        text-align: center;
+        padding-bottom: 20px;
+    }
+    .div img{
+        display: inline-block;
+        height:150px;
+        width:150px;
+        border-radius:10px;
+    }
+    #menu{
+        display: flex;
+        gap:60px;
+        justify-content: space-around;
+    }
+    #menu h2{
+        font-size:xx-large;
+    }
+    .div ul{
+        font-size: x-large;
+        padding-left: 10px;
+    }
+    .div li{
+        color: #C9A0A0;
+    }
+    #best{
+        display: flex;
+        gap:60px;
+        justify-content: space-around;
+    }
+    .sell img{
+         display: inline-block;
+         border-radius:30px;
+        height:150px;
+        width:150px;
+        padding-left: 40px;
+        padding-top: 10px;
+    }
+    #best h2{
+        font-size: xx-large;
+        padding-left: 40px;
+    }
+    #best p{
+        font-size: x-large;
+        padding-left: 40px;
+        color:#C9A0A0
+    }
+    #sec5{
+        background-color: #2B050B;
+        padding: 50px;
+    }
+    #special{
+        display: flex;
+        justify-content: space-around;
+        gap: 60px;
+    }
+    #special img{
+        height:500px;
+        width:450px;
+        border-radius:10px;
+    }
+    #cup{
+        text-align: center;
+        font-size: 20px;
+        padding-bottom:50px;
+    }
+    #special p{
+        font-size: 20px;
+        color: #C9A0A0;
+    }
+    
+        #sec6{
+            background-color:#2B050B;
+            padding: 80px;
+            text-align: center;
+            width:100%;
+            height:100%;
+        }
+        #sec6{
+            letter-spacing: 3px;
+            padding: 30px;
+            font-size:xx-large;
+        }
+        .cont{
+            color:#C9A0A0;
+        }
+        #sec6 a{
+            text-decoration: none;
+            color: #C9A0A0;
+        }
+        @media (max-width: 600px) {
+    #sec1 {
+        justify-content: center;
+    }
+
+    #sec2 {
+        padding-top: 135px;
+    }
+
+    .sell,
+    #special > div {
+        max-width: 100%;
+    }
+        }
+</style>
+<body>
+   <section id="sec1">
+   <article><img src="velorelogo.jpg" alt="Velore"/>
+   </article>
+   <article>
+    <a href="#sec2">Home</a>
+   <a href="#sec3">About</a>
+   <a href="#sec4">Menu</a>
+   <a href="#sec5">Craft</a>
+   <a href="#sec6">Contact</a>
+   </article>
+   </section>
+   <section id="sec2">
+   <article id="taste">
+    <h1><strong>A TASTE OF ROYALTY</strong></h1>
+   </article>
+   <article>
+    <h1><strong>A TOUCH OF ELEGANCE</strong></h1>
+   </article>
+   <div>
+   <article>
+    <p>Here every coffee carries a legacy, <br>every cup is a masterpiece, <br>and every visit creates a beautiful memory.</p>
+    <p>Step into a world of exquisite flavours, <br>timeless elegance, and <br>extraordinary coffee experiences. <br>Because here, <br>every sip makes you feel like royalty. </p>
+   </article>
+   <article>
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/057/332/573/small/the-beauty-of-coffee-steam-against-a-dark-and-elegant-background-free-photo.jpg"/>
+   </article>
+   </div>
+   </section>
+   <section id="sec3">
+    <article>
+        <h1><strong>The Story of Velore</strong></h1>
+        <br><br>
+        <h2><b>A Legacy Brewed with Elegance</b></h2>
+        <br>
+        <p>Every extraordinary journey begins with a beautiful dream. VELORE was born from a passion for the art of coffee and a vision to create something beyond the ordinary.</p>
+        <p>Inspired by the charm of royal traditions,timeless elegance, and the warmth of classic coffee culture, we imagined a place where every cup tells a story, every flavour creates a memory, and every moment feels special.</p>
+        <p>What began as a simple love for coffee evolved into a vision of bringing luxury, comfort, and exceptional taste together under one roof.</p>
+        <p>At VELORE, we believe coffee is more than justa beverage. It is a ritual, a feeling abnd a reason to pause and appreciate life's beautiful moments.</p>
+        <p>From the rich aroma of freshly brewed cofee to delighful treats and an atmoshere filled with sophistication, every litle detail is thoughtfully brought together to ceate an unforgettable experience.</p>
+        <p>Whether you seek a peaceful escape, a memorale conversation, a little celebration, or simply your favourite cup of coffee, VELORE welcomes you eith warmth and elegance.</p>
+        <br><br>
+        <h2>Our Philosophy</h2>
+        <br>
+        <p>We believe in elegance without extravagance, quality without compromise, and hospitality that makes everyone feel like royalty.</p>
+        <br><br>
+        <h2>Our Promise</h2>
+        <br>
+        <p>To turn ordinary coffee moments into extraordinary memories.</p>
+    </article>
+   </section>
+   <section id="sec4">
+    <h1>The Royal Menu</h1>
+   <article id="menu">
+    <div class="div">
+        <img src="coffee.jpg" alt="coffee"/>
+        <h2>Signature Coffee</h2>
+        <ul>
+            <li>Expresso</li>
+            <li>Americano</li>
+            <li>Cafe Latte</li>
+            <li>Cappucciono</li>
+            <li>Cafe Mocha</li>
+        </ul>
+    </div>
+   <div class="div">
+    <img src="iced.jpg" alt="iced"/>
+    <h2>Iced Temptations</h2>
+    <ul>
+        <li>Iced Americano</li>
+        <li>Iced Caramel Latte</li>
+        <li>Iced Spanish Latte</li>
+        <li>Cold Brew</li>
+        <li>Iced Mocha</li>
+    </ul>
+    </div>
+    <div class="div">
+        <img src="cake.jpg"  alt="cake"/>
+        <h2>Royal Desserts</h2>
+        <ul>
+            <li>Chocolate Truffle cake</li>
+            <li>classic Cheesecake</li>
+            <li>Triamisu</li>
+            <li>Chocolate Lava cake</li>
+            <li>Blueberry Muffin</li>
+        </ul>
+    </div>
+    <div class="div">
+        <img src="bread.jpg" alt="bread"/>
+        <h2>Beyond Coffee</h2>
+        <ul>
+            <li>Matcha latte</li>
+            <li>Strawberry Milkshake</li>
+            <li>Classic Masala Chai</li>
+            <li>Royal Kashmiri Kahwa</li>
+            <li>Fresh Lemon Iced Tea</li>
+        </ul>
+    </div>
+   </article>
+   <h1>the Royal Four</h1>
+   <article id="best">
+     <div class="sell">
+         <img src="gold.jpg" alt="best seller"/>
+        <h2>Golden Caramel Macchiato</h2>
+        <p>rich Expresso, creamy milk and golden caramel drizzle.</p>
+     </div>
+     <div class="sell">
+        <img src="vel.jpg" alt="best seller"/>
+        <h2>VELORE Signature Mocha</h2>
+        <p>A bautiful blend of espresso and rich chocolate.</p>
+     </div>
+     <div class="sell">
+        <img src="tira.jpg" alt="best seller"/>
+        <h2>Royal Triamisu</h2>
+        <p>classic coffee-flavoured dessert with creamy layers.</p>
+     </div>
+     <div class="sell">
+        <img src="cro.jpg" alt="best seller"/>
+        <h2>Royal Croissant</h2>
+        <p>Golden, buttery and delicately flaky, baked to perfection for a truly royal indulgence.</p>
+     </div>
+   </article>
+   </section>
+   <section id="sec5">
+    <article id="cup">
+        <h1>The VELORE Cup Studio</h1>
+        <p>Your Cup, Your Style, Your Masterpiece</p>
+       </article>
+        <article id="special">
+        <div>
+            <img src="cup.jpg" alt="cup"/>
+            <P>Design your own cup with colors, intials, names, quotes, stickers and doodles.<br></P>
+        </div>
+        <div>
+            <img src="virtual.jpg" alt="coffee fortune"/>
+            <p>Reveal a little message with your virtual coffee.</p>
+        </div>
+        <div>
+            <img src="puzzle.jpg" alt="puzzle"/>
+            <p>Fun coffee trivia, word puzzles and guess the drink challenges.</p>
+        </div>
+    </article>
+   </section>
+   <section id="sec6">
+        <p class="cont">We would love to hear from you</p>
+        <h2>GET IN TOUCH</h2>
+        <div class="us">
+            <h4 class="cont">Contact us</h4>
+            <p class="cont"> We would love to hear from you.</p><br>
+            <br><h3>Email Address</h3>
+            <a href="mailto:royal@coffee.com">royal@coffee.com</a>
+            <br>
+            <h3>Phone Number</h3>
+            <a href="9456123787">9456123787</a>
+            <h3>Location</h3>
+            <p>Chandigarh, India</p>
+        </div>
+    </section>
+</body>
+</html>
